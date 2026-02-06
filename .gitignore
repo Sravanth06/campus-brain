@@ -1,0 +1,14 @@
+# Ignore Python junk
+__pycache__/
+*.py[cod]
+venv/
+.env
+users.db
+
+# Ignore Node junk
+node_modules/
+dist/
+.DS_Store
+
+# Ignore IDE settings
+.vscode/
