@@ -3,51 +3,53 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 import shutil
 import os
-from brain import initialize_index, get_answer
-#############################
-#############################
+import brain
+import uvicorn
+
 app = FastAPI()
 
-# This creates a magic URL: http://localhost:8000/files/image.png
-app.mount("/files", StaticFiles(directory="data"), name="files")
-
-# Allow the frontend to talk to us (CORS)
+# --- 1. ENABLE CORS ---
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=["*"], 
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
 
-# Create a folder to store uploaded files if it doesn't exist
-os.makedirs("./data", exist_ok=True)
-
-# Startup event: Load the brain when server starts
+# --- 2. STARTUP EVENT (UPDATED) ---
 @app.on_event("startup")
-def startup_event():
-    initialize_index()
+async def startup_event():
+    # We changed the name in brain.py to 'update_index'
+    brain.update_index() 
 
+# --- 3. API ENDPOINTS ---
 @app.get("/")
-def home():
-    return {"message": "Campus Brain Backend is Running!"}
+def read_root():
+    return {"status": "Campus Brain is Online 🚀"}
 
-# --- UPLOAD ENDPOINT ---
 @app.post("/upload")
 async def upload_file(file: UploadFile = File(...)):
-    # 1. Save the file to the ./data folder
-    file_path = f"./data/{file.filename}"
-    with open(file_path, "wb") as buffer:
-        shutil.copyfileobj(file.file, buffer)
+    if not os.path.exists("./data"):
+        os.makedirs("./data")
+        
+    file_location = f"./data/{file.filename}"
+    with open(file_location, "wb+") as file_object:
+        shutil.copyfileobj(file.file, file_object)
     
-    # 2. Reload the brain to include this new file
-    initialize_index()
-    
-    return {"status": "success", "filename": file.filename, "message": "File processed!"}
+    # Trigger the smart scan immediately after upload
+    brain.update_index()
+    return {"info": f"file '{file.filename}' saved at '{file_location}'"}
 
-# --- SEARCH ENDPOINT ---
 @app.get("/search")
 def search(query: str):
-    # 1. Ask the brain
-    answer = get_answer(query)
-    return {"question": query, "answer": answer}
+    answer = brain.get_answer(query)
+    return {"answer": answer}
+
+# --- 4. SERVE FILES ---
+if not os.path.exists("./data"):
+    os.makedirs("./data")
+app.mount("/files", StaticFiles(directory="./data"), name="files")
+
+if __name__ == "__main__":
+    uvicorn.run(app, host="0.0.0.0", port=8000)

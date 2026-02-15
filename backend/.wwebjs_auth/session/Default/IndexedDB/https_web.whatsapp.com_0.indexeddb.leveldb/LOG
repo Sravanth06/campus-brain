@@ -1,0 +1,61 @@
+2026/02/09-23:27:33.519 4c04 Reusing MANIFEST C:\Users\srava\OneDrive\Desktop\campus_brain_backend\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/02/09-23:27:33.520 4c04 Recovering log #313
+2026/02/09-23:27:33.532 4c04 Reusing old log C:\Users\srava\OneDrive\Desktop\campus_brain_backend\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000313.log 
+2026/02/09-23:28:03.461 4c04 Level-0 table #320: started
+2026/02/09-23:28:03.505 4c04 Level-0 table #320: 1398430 bytes OK
+2026/02/09-23:28:03.508 4c04 Delete type=0 #313
+2026/02/09-23:28:03.511 4c04 Compacting 1@1 + 4@2 files
+2026/02/09-23:28:03.625 4c04 Generated table #321@1: 47187 keys, 2209486 bytes
+2026/02/09-23:28:03.739 4c04 Generated table #322@1: 44938 keys, 2207197 bytes
+2026/02/09-23:28:03.851 4c04 Generated table #323@1: 32424 keys, 2195992 bytes
+2026/02/09-23:28:03.904 4c04 Generated table #324@1: 29501 keys, 952163 bytes
+2026/02/09-23:28:03.904 4c04 Compacted 1@1 + 4@2 files => 7564838 bytes
+2026/02/09-23:28:03.906 4c04 compacted to: files[ 0 0 4 0 0 0 0 ]
+2026/02/09-23:28:03.907 4c04 Delete type=2 #302
+2026/02/09-23:28:03.907 4c04 Delete type=2 #315
+2026/02/09-23:28:03.907 4c04 Delete type=2 #316
+2026/02/09-23:28:03.907 4c04 Delete type=2 #317
+2026/02/09-23:28:03.907 4c04 Delete type=2 #320
+2026/02/09-23:29:07.570 170 Level-0 table #326: started
+2026/02/09-23:29:07.609 170 Level-0 table #326: 1034725 bytes OK
+2026/02/09-23:29:07.612 170 Delete type=0 #319
+2026/02/09-23:29:09.279 4c04 Compacting 1@1 + 4@2 files
+2026/02/09-23:29:09.406 4c04 Generated table #327@1: 53478 keys, 2220562 bytes
+2026/02/09-23:29:09.510 4c04 Generated table #328@1: 38225 keys, 2206805 bytes
+2026/02/09-23:29:09.621 4c04 Generated table #329@1: 40317 keys, 2192374 bytes
+2026/02/09-23:29:09.658 4c04 Generated table #330@1: 19449 keys, 714776 bytes
+2026/02/09-23:29:09.658 4c04 Compacted 1@1 + 4@2 files => 7334517 bytes
+2026/02/09-23:29:09.661 4c04 compacted to: files[ 0 0 4 0 0 0 0 ]
+2026/02/09-23:33:01.862 4c04 Level-0 table #332: started
+2026/02/09-23:33:01.900 4c04 Level-0 table #332: 1222885 bytes OK
+2026/02/09-23:33:01.902 4c04 Delete type=2 #321
+2026/02/09-23:33:01.902 4c04 Delete type=2 #322
+2026/02/09-23:33:01.902 4c04 Delete type=2 #323
+2026/02/09-23:33:01.903 4c04 Delete type=2 #324
+2026/02/09-23:33:01.903 4c04 Delete type=0 #325
+2026/02/09-23:33:01.903 4c04 Delete type=2 #326
+2026/02/09-23:33:01.909 4c04 Compacting 1@1 + 4@2 files
+2026/02/09-23:33:02.018 4c04 Generated table #333@1: 46937 keys, 2208445 bytes
+2026/02/09-23:33:02.138 4c04 Generated table #334@1: 49281 keys, 2215556 bytes
+2026/02/09-23:33:02.239 4c04 Generated table #335@1: 31460 keys, 2192751 bytes
+2026/02/09-23:33:02.296 4c04 Generated table #336@1: 30770 keys, 1180440 bytes
+2026/02/09-23:33:02.296 4c04 Compacted 1@1 + 4@2 files => 7797192 bytes
+2026/02/09-23:33:02.297 4c04 compacted to: files[ 0 0 4 0 0 0 0 ]
+2026/02/09-23:33:02.298 4c04 Delete type=2 #327
+2026/02/09-23:33:02.299 4c04 Delete type=2 #328
+2026/02/09-23:33:02.299 4c04 Delete type=2 #329
+2026/02/09-23:33:02.299 4c04 Delete type=2 #330
+2026/02/09-23:33:02.299 4c04 Delete type=2 #332
+2026/02/09-23:33:04.827 4c04 Level-0 table #338: started
+2026/02/09-23:33:04.866 4c04 Level-0 table #338: 1237208 bytes OK
+2026/02/09-23:33:04.868 4c04 Delete type=0 #331
+2026/02/09-23:33:04.872 4c04 Compacting 1@1 + 3@2 files
+2026/02/09-23:33:04.985 4c04 Generated table #339@1: 46198 keys, 2209149 bytes
+2026/02/09-23:33:05.101 4c04 Generated table #340@1: 47648 keys, 2213856 bytes
+2026/02/09-23:33:05.199 4c04 Generated table #341@1: 31383 keys, 2077660 bytes
+2026/02/09-23:33:05.199 4c04 Compacted 1@1 + 3@2 files => 6500665 bytes
+2026/02/09-23:33:05.200 4c04 compacted to: files[ 0 0 4 0 0 0 0 ]
+2026/02/09-23:33:05.201 4c04 Delete type=2 #333
+2026/02/09-23:33:05.201 4c04 Delete type=2 #334
+2026/02/09-23:33:05.201 4c04 Delete type=2 #335
+2026/02/09-23:33:05.202 4c04 Delete type=2 #338
